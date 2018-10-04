@@ -14,6 +14,8 @@ column name | data type | details
 
 ```has_many :pictures```
 ```has_many :follows```
+```has_many :followers```
+```has_many :affection```
 
 ```
 pictures
