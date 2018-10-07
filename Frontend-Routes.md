@@ -5,6 +5,7 @@
    * ``Navbar``
    * ``Main photo content``
 
+The following routes will render the page body:
 
 * ``/``
  * ``Splash``
