@@ -7,6 +7,7 @@
 ## Phase 3: Post Pictures (10/13/18, 2 days)
 * Logged in users can post pictures
 * Logged in users can view an index of pictures
+* Logged in users can delete selected pictures
 
 ## Phase 4: Follows (10/15/18, 2 days)
 * Users can have followers
