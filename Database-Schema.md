@@ -1,9 +1,7 @@
 Welcome to the Fullstack wiki!
 
 
-```
-users
-```
+'users'
 column name | data type | details
 ------------|-----------|-
 ```id```          | integer   | not null, primary key
