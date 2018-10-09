@@ -37,4 +37,4 @@ column name | data type | details
 
 * index on `follower_id`
 * index on `followee_id`
-*`belongs_to :user`
+* `belongs_to :user`
