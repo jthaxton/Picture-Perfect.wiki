@@ -7,17 +7,17 @@
 
 
 * ``/``
- * ``Splash``
+  * ``Splash``
 * ``/login``
- * ``SessionForm``
+  * ``SessionForm``
 * ``/signup``
- * ``SessionForm``
+  * ``SessionForm``
 * ``/feed``
- * ``PhotoIndex``
-   * ``PhotoIndexItem``
+  * ``PhotoIndex``
+    * ``PhotoIndexItem``
 * ``/users/:userId``
- * ``Profile``
- * ``PhotoIndex``
-   * ``PhotoIndexItem``
+  * ``Profile``
+  * ``PhotoIndex``
+    * ``PhotoIndexItem``
 * ``/photo/:photoId``
- * ``PhotoShow``
+  * ``PhotoShow``
