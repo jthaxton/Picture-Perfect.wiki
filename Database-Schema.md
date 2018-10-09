@@ -12,8 +12,8 @@ column name | data type | details
 * index on `session_token, unique: true`
 * `has_many :pictures`
 * `has_many :follows`
-*`has_many :followers`
-*`has_many :affection`
+* `has_many :followers`
+* `has_many :affection`
 
 
 `pictures`
