@@ -16,9 +16,9 @@ column name | data type | details
 ```has_many :followers```
 ```has_many :affection```
 
-```
-pictures
-```
+
+`pictures`
+
 column name | data type | details
 ------------|-----------|-
 ```id```          | integer   | not null, primary key
@@ -26,9 +26,9 @@ column name | data type | details
 
 ```belongs_to :user```
 
-```
-follows
-```
+
+`follows`
+
 column name | data type | details
 ------------|-----------|-
 ```id```          | integer    | not null, primary key
