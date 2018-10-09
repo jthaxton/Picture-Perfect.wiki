@@ -13,8 +13,8 @@ column name | data type | details
 
 * `has_many :pictures`
 * `has_many :follows`
-*`has_many :followers`
-*`has_many :affection`
+* `has_many :followers`
+* `has_many :affection`
 
 
 `pictures`
@@ -38,4 +38,4 @@ column name | data type | details
 
 * index on `user_id`
 
-*`belongs_to :user`
+* `belongs_to :user`
