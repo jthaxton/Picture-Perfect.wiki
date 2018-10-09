@@ -1,4 +1,4 @@
-### `users`
+#### `users`
 
 column name | data type | details
 ------------|-----------|-
@@ -17,7 +17,7 @@ column name | data type | details
 * `has_many :affection`
 
 
-### `pictures`
+#### `pictures`
 
 column name | data type | details
 ------------|-----------|-
@@ -29,7 +29,7 @@ column name | data type | details
 * `belongs_to :user`
 
 
-### `follows`
+#### `follows`
 
 column name | data type | details
 ------------|-----------|-
