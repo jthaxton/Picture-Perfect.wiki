@@ -17,6 +17,8 @@ column name | data type | details
 * `has_many :affection`
 
 
+
+
 `pictures`
 
 column name | data type | details
