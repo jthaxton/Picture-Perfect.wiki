@@ -10,6 +10,7 @@ column name | data type | details
 
 * index on `username, unique: true`
 * index on `session_token, unique: true`
+
 * `has_many :pictures`
 * `has_many :follows`
 *`has_many :followers`
@@ -24,6 +25,7 @@ column name | data type | details
 ```user_id ```    | integer   | not null, indexed, foreign key
 
 * index on `user_id`
+
 * `belongs_to :user`
 
 
@@ -35,4 +37,5 @@ column name | data type | details
 ```user_id```     | integer   | not null, indexed, foreign key
 
 * index on `user_id`
+
 *`belongs_to :user`
