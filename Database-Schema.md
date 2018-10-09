@@ -1,4 +1,4 @@
-#### `users`
+`users`
 
 column name | data type | details
 ------------|-----------|-
@@ -10,14 +10,13 @@ column name | data type | details
 
 * index on `username, unique: true`
 * index on `session_token, unique: true`
-
 * `has_many :pictures`
 * `has_many :follows`
-* `has_many :followers`
-* `has_many :affection`
+*`has_many :followers`
+*`has_many :affection`
 
 
-#### `pictures`
+`pictures`
 
 column name | data type | details
 ------------|-----------|-
@@ -25,17 +24,17 @@ column name | data type | details
 ```user_id ```    | integer   | not null, indexed, foreign key
 
 * index on `user_id`
-
 * `belongs_to :user`
 
 
-#### `follows`
+`follows`
 
 column name | data type | details
 ------------|-----------|-
 ```id```          | integer    | not null, primary key
-```user_id```     | integer   | not null, indexed, foreign key
+```follower_id```     | integer   | not null, indexed, foreign key
+```followee_id```     | integer   | not null, indexed, foreign key
 
-* index on `user_id`
-
-* `belongs_to :user`
+* index on `follower_id`
+* index on `followee_id`
+*`belongs_to :user`
