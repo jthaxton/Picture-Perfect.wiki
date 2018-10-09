@@ -23,6 +23,13 @@
         url: "AWS here"
       }
     }
+    follows : {
+      1: {
+        id: 1,
+        follower_id: 2,
+        followee_id: 1
+      }
+    }
   },
   ui: {
     loading: true/false
