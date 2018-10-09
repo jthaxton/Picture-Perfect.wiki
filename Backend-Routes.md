@@ -16,7 +16,7 @@
 * ``GET /api/photos`` - returns relevant photos
 * ``GET /api/photo/:id`` - returns selected photo
 * ``POST /api/photos`` - uploads a photo
-* ``DELETE /api/photos`` - removes a photo
+* ``DELETE /api/photos/:id`` - removes a photo
 
 ### ``follows``
 * ``POST /api/users/:id/follows`` - follow a user
