@@ -1,6 +1,3 @@
-Welcome to the Fullstack wiki!
-
-
 `users`
 
 column name | data type | details
@@ -11,10 +8,12 @@ column name | data type | details
 ```password_digest``` | string | not null
 ```email```        | string    | not null, unique, indexed
 
-```has_many :pictures```
-```has_many :follows```
-```has_many :followers```
-```has_many :affection```
+* index on `username, unique: true`
+* index on `session_token, unique: true`
+* `has_many :pictures`
+* `has_many :follows`
+*`has_many :followers`
+*`has_many :affection`
 
 
 `pictures`
@@ -24,7 +23,8 @@ column name | data type | details
 ```id```          | integer   | not null, primary key
 ```user_id ```    | integer   | not null, indexed, foreign key
 
-```belongs_to :user```
+* index on `user_id`
+* `belongs_to :user`
 
 
 `follows`
@@ -34,4 +34,5 @@ column name | data type | details
 ```id```          | integer    | not null, primary key
 ```user_id```     | integer   | not null, indexed, foreign key
 
-```belongs_to :user```
+* index on `user_id`
+*`belongs_to :user`
