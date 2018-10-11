@@ -22,4 +22,4 @@
 * Profile page allows photos to be uploaded
 * Uploaded photos are displayed
 
-## Phase 7: README (, 0.5 days)
+## Phase 7: README (10/18/18, 0.5 days)
