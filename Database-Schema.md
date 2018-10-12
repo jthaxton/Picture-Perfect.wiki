@@ -22,6 +22,7 @@ column name | data type | details
 ------------|-----------|-
 ```id```          | integer   | not null, primary key
 ```user_id ```    | integer   | not null, indexed, foreign key
+```body```        | text      | 
 
 * index on `user_id`
 * `belongs_to :user`
