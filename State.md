@@ -5,14 +5,12 @@
       1: {
         id: 1,
         username: "seinfeld2000",
-        email: "therealjerry@gmail.com",
-        followerIds: [2,3,4]
+        email: "therealjerry@gmail.com"
       },
       2: {
         id: 2,
         username: "costanzathemanza",
-        email: "curiousgeorge@gmail.com",
-        followerIds: [1,2,3,4]
+        email: "curiousgeorge@gmail.com"
       }
     }
     pictures: {
